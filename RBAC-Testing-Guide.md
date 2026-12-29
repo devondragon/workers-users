@@ -6,7 +6,7 @@ This guide walks you through setting up a separate Cloudflare environment to tes
 ## Prerequisites
 - Cloudflare account
 - Wrangler CLI installed (`npm install -g wrangler`)
-- Node.js 16.17.0 or later
+- Node.js 22.22.2+, 24.15.0+, or 26
 
 ## Step 1: Create Test Infrastructure in Cloudflare
 

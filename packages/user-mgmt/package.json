@@ -14,10 +14,10 @@
     "session-state": "file:../session-state"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.20.3",
+    "@cloudflare/vitest-plugin": "^1.13.2",
     "@cloudflare/workers-types": "^4.20240117.0",
     "typescript": "^5.0.4",
-    "vitest": "^4.1.10",
-    "wrangler": "^4.127.1"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.177.0"
   }
 }
