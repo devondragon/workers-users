@@ -5,13 +5,10 @@
     "packages/*"
   ],
   "devDependencies": {
-    "lerna": "^10.0.0"
+    "lerna": "^10.1.3"
   },
   "dependencies": {
     "itty-router": "^5.0.17",
     "typescript": "^5.8.3"
-  },
-  "overrides": {
-    "js-yaml": "^4.3.1"
   }
 }

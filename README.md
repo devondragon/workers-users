@@ -111,7 +111,7 @@ myproject/
 ## Installation and Dependencies
 
 ### Install Node.js and NPM
-You will need to have a Node version of 16.17.0 or later (as required by Wrangler). The Node installation includes NPM (the Node Package Manager).
+You will need to have a supported Node version: 22.22.2 or later in the 22.x line, 24.15.0 or later in the 24.x line, or 26 (as required by Lerna and Wrangler). The Node installation includes NPM (the Node Package Manager).
 
 [Install Node.js](https://nodejs.org/en/)
 
